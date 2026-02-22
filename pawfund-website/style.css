@@ -1,0 +1,56 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Open Sans', sans-serif; color: #2d3436; line-height: 1.6; background: #fdfdfd; }
+
+/* Header */
+header { 
+    padding: 20px 8%; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.logo { font-family: 'Montserrat', sans-serif; font-size: 28px; font-weight: 700; color: #4db6ac; }
+.logo span { color: #2d3436; }
+nav a { text-decoration: none; color: #636e72; margin-left: 30px; font-weight: 600; transition: 0.3s; }
+nav a:hover { color: #4db6ac; }
+.nav-donate { background: #4db6ac; color: white !important; padding: 10px 20px; border-radius: 8px; }
+
+/* Hero Section */
+.hero { 
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.hero-content h1 { font-family: 'Montserrat', sans-serif; font-size: 56px; max-width: 800px; margin-bottom: 20px; }
+.hero-content p { font-size: 22px; margin-bottom: 40px; opacity: 0.9; }
+
+/* Botões */
+button { cursor: pointer; border: none; font-weight: 700; transition: 0.3s; }
+.btn-primary { background: #ff7675; color: white; padding: 18px 35px; border-radius: 50px; font-size: 18px; margin-right: 15px; }
+.btn-secondary { background: white; color: #2d3436; padding: 18px 35px; border-radius: 50px; font-size: 18px; }
+.btn-primary:hover { background: #d63031; transform: scale(1.05); }
+
+/* Stats Bar */
+.stats { display: flex; justify-content: center; gap: 100px; padding: 50px; background: white; border-bottom: 1px solid #eee; }
+.stat-item { text-align: center; }
+.stat-item strong { font-size: 32px; color: #4db6ac; display: block; }
+
+/* Catalog */
+.pet-catalog { padding: 80px 8%; }
+.pet-catalog h2 { text-align: center; font-size: 36px; margin-bottom: 50px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: 0.3s; }
+.card:hover { transform: translateY(-10px); }
+.card img { width: 100%; height: 250px; object-fit: cover; }
+.card-info { padding: 25px; text-align: center; }
+.btn-card { background: #f0f0f0; padding: 10px 20px; border-radius: 5px; margin-top: 15px; width: 100%; }
+
+footer { background: #2d3436; color: white; padding: 40px; text-align: center; margin-top: 50px; }

@@ -1,0 +1,9 @@
+{
+  "name": "pawfund-website",
+  "version": "1.0.0",
+  "description": "PawFund USA - Animal Rescue Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve"
+  }
+}
